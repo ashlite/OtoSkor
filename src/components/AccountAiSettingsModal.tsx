@@ -43,7 +43,7 @@ const PROVIDER_CARDS: Array<{
   {
     id: 'gemini',
     title: 'Google Gemini',
-    subtitle: 'Layanan bawaan akun & pencarian web.',
+    subtitle: 'Layanan AI server & pencarian web.',
     icon: 'cpu',
   },
   {
